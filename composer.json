@@ -6,6 +6,6 @@
     "license": "MIT",
     "require": {
         "php": ">=7.2.9",
-        "composer/installers": "~1.0"
+        "composer/installers": "~1.0|^2.0"
     }
 }
